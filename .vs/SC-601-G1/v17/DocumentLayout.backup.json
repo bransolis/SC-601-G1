@@ -1,0 +1,581 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Coding_Github\\SC-601-G1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\wwwroot\\css\\eventos.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\wwwroot\\css\\eventos.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\wwwroot\\js\\eventos.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\wwwroot\\js\\eventos.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\views\\eventos\\modalplanear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\views\\eventos\\modalplanear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\views\\shared\\pestanasfavoritos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\views\\shared\\pestanasfavoritos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\views\\eventos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\views\\eventos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\controllers\\eventoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\controllers\\eventoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\views\\favoritos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\views\\favoritos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\views\\eventos\\ver.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\views\\eventos\\ver.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\repositorios\\eventorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\repositorios\\eventorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\repositorios\\ieventorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\repositorios\\ieventorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\models\\viewmodels\\eventoviewmodels.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\models\\viewmodels\\eventoviewmodels.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\wwwroot\\css\\eventos.css||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\wwwroot\\css\\eventos.css||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\controllers\\favoritoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\controllers\\favoritoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\wwwroot\\js\\lugar.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\wwwroot\\js\\lugar.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\mapiticos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\mapiticos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\wwwroot\\css\\mapiticos.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\wwwroot\\css\\mapiticos.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\views\\lugares\\ver.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\views\\lugares\\ver.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\controllers\\lugarescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\controllers\\lugarescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\repositorios\\lugarrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\repositorios\\lugarrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\repositorios\\ilugarrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\repositorios\\ilugarrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\models\\viewmodels\\lugarviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\models\\viewmodels\\lugarviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\servicios\\almacenfotoslocal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\servicios\\almacenfotoslocal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\servicios\\ialmacenfotos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\servicios\\ialmacenfotos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\views\\mapa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\views\\mapa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\wwwroot\\js\\mapa.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\wwwroot\\js\\mapa.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\views\\lugares\\agregar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\views\\lugares\\agregar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\controllers\\mapacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\controllers\\mapacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\repositorios\\maparepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\repositorios\\maparepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\repositorios\\imaparepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\repositorios\\imaparepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\models\\viewmodels\\mapaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\models\\viewmodels\\mapaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\models\\viewmodels\\agregaraventuraviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\models\\viewmodels\\agregaraventuraviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|c:\\coding_github\\sc-601-g1\\mapiticos\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E699166-748B-4F8A-BB5C-8BBAB2CE2FB6}|Mapiticos\\Mapiticos.csproj|solutionrelative:mapiticos\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 245,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "eventos.css",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\wwwroot\\css\\eventos.css",
+              "RelativeDocumentMoniker": "Mapiticos\\wwwroot\\css\\eventos.css",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\wwwroot\\css\\eventos.css",
+              "RelativeToolTip": "Mapiticos\\wwwroot\\css\\eventos.css",
+              "ViewState": "AgIAAEoCAAAAAAAAAADwv1ICAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-10-31T02:59:10.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Eventos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mapiticos\\Views\\Eventos\\Index.cshtml",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Eventos\\Index.cshtml",
+              "RelativeToolTip": "Mapiticos\\Views\\Eventos\\Index.cshtml",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAqwMQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-31T02:43:24.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ModalPlanear.cshtml",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Eventos\\ModalPlanear.cshtml",
+              "RelativeDocumentMoniker": "Mapiticos\\Views\\Eventos\\ModalPlanear.cshtml",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Eventos\\ModalPlanear.cshtml",
+              "RelativeToolTip": "Mapiticos\\Views\\Eventos\\ModalPlanear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-31T02:39:06.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "eventos.js",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\wwwroot\\js\\eventos.js",
+              "RelativeDocumentMoniker": "Mapiticos\\wwwroot\\js\\eventos.js",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\wwwroot\\js\\eventos.js",
+              "RelativeToolTip": "Mapiticos\\wwwroot\\js\\eventos.js",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAwwAUBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-10-31T02:40:02.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EventosController.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Controllers\\EventosController.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Controllers\\EventosController.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Controllers\\EventosController.cs",
+              "RelativeToolTip": "Mapiticos\\Controllers\\EventosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T02:43:01.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PestanasFavoritos.cshtml",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Shared\\PestanasFavoritos.cshtml",
+              "RelativeDocumentMoniker": "Mapiticos\\Views\\Shared\\PestanasFavoritos.cshtml",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Shared\\PestanasFavoritos.cshtml",
+              "RelativeToolTip": "Mapiticos\\Views\\Shared\\PestanasFavoritos.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-31T02:37:47.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Mapiticos\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Mapiticos\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-04T18:19:20.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ver.cshtml",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Eventos\\Ver.cshtml",
+              "RelativeDocumentMoniker": "Mapiticos\\Views\\Eventos\\Ver.cshtml",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Eventos\\Ver.cshtml",
+              "RelativeToolTip": "Mapiticos\\Views\\Eventos\\Ver.cshtml",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAAwNwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-31T02:43:46.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Favoritos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mapiticos\\Views\\Favoritos\\Index.cshtml",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Favoritos\\Index.cshtml",
+              "RelativeToolTip": "Mapiticos\\Views\\Favoritos\\Index.cshtml",
+              "ViewState": "AgIAAGoBAAAAAAAAAADgv5UBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-31T02:34:19.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Program.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Program.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Program.cs",
+              "RelativeToolTip": "Mapiticos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-02T00:59:24.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IEventoRepositorio.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Repositorios\\IEventoRepositorio.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Repositorios\\IEventoRepositorio.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Repositorios\\IEventoRepositorio.cs",
+              "RelativeToolTip": "Mapiticos\\Repositorios\\IEventoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T02:41:51.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EventoRepositorio.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Repositorios\\EventoRepositorio.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Repositorios\\EventoRepositorio.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Repositorios\\EventoRepositorio.cs",
+              "RelativeToolTip": "Mapiticos\\Repositorios\\EventoRepositorio.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAwwCIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T02:42:22.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EventoViewModels.cs.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Models\\ViewModels\\EventoViewModels.cs.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Models\\ViewModels\\EventoViewModels.cs.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Models\\ViewModels\\EventoViewModels.cs.cs",
+              "RelativeToolTip": "Mapiticos\\Models\\ViewModels\\EventoViewModels.cs.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwGsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T02:41:04.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "eventos.css",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\wwwroot\\css\\eventos.css",
+              "RelativeDocumentMoniker": "Mapiticos\\wwwroot\\css\\eventos.css",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\wwwroot\\css\\eventos.css",
+              "RelativeToolTip": "Mapiticos\\wwwroot\\css\\eventos.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwKQCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-10-31T02:40:26.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FavoritosController.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Controllers\\FavoritosController.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Controllers\\FavoritosController.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Controllers\\FavoritosController.cs",
+              "RelativeToolTip": "Mapiticos\\Controllers\\FavoritosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T02:14:32.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IAlmacenFotos.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Servicios\\IAlmacenFotos.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Servicios\\IAlmacenFotos.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Servicios\\IAlmacenFotos.cs",
+              "RelativeToolTip": "Mapiticos\\Servicios\\IAlmacenFotos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T19:23:00.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Lugar.js",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\wwwroot\\js\\Lugar.js",
+              "RelativeDocumentMoniker": "Mapiticos\\wwwroot\\js\\Lugar.js",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\wwwroot\\js\\Lugar.js",
+              "RelativeToolTip": "Mapiticos\\wwwroot\\js\\Lugar.js",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwE4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-10-04T19:04:17.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "mapa.js",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\wwwroot\\js\\mapa.js",
+              "RelativeDocumentMoniker": "Mapiticos\\wwwroot\\js\\mapa.js",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\wwwroot\\js\\mapa.js",
+              "RelativeToolTip": "Mapiticos\\wwwroot\\js\\mapa.js",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAAAAQBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-10-04T19:00:01.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MapaController.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Controllers\\MapaController.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Controllers\\MapaController.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Controllers\\MapaController.cs",
+              "RelativeToolTip": "Mapiticos\\Controllers\\MapaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T18:59:50.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Almacenfotoslocal.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Servicios\\Almacenfotoslocal.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Servicios\\Almacenfotoslocal.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Servicios\\Almacenfotoslocal.cs",
+              "RelativeToolTip": "Mapiticos\\Servicios\\Almacenfotoslocal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T19:23:29.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Mapiticos.csproj",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Mapiticos.csproj",
+              "RelativeDocumentMoniker": "Mapiticos\\Mapiticos.csproj",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Mapiticos.csproj",
+              "RelativeToolTip": "Mapiticos\\Mapiticos.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-04T19:54:16.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MapaRepositorio.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Repositorios\\MapaRepositorio.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Repositorios\\MapaRepositorio.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Repositorios\\MapaRepositorio.cs",
+              "RelativeToolTip": "Mapiticos\\Repositorios\\MapaRepositorio.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAIwI4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T18:59:39.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IMapaRepositorio.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Repositorios\\IMapaRepositorio.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Repositorios\\IMapaRepositorio.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Repositorios\\IMapaRepositorio.cs",
+              "RelativeToolTip": "Mapiticos\\Repositorios\\IMapaRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T18:59:28.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MapaViewModel.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Models\\ViewModels\\MapaViewModel.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Models\\ViewModels\\MapaViewModel.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Models\\ViewModels\\MapaViewModel.cs",
+              "RelativeToolTip": "Mapiticos\\Models\\ViewModels\\MapaViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T18:59:10.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Mapa\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mapiticos\\Views\\Mapa\\Index.cshtml",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Mapa\\Index.cshtml",
+              "RelativeToolTip": "Mapiticos\\Views\\Mapa\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-04T18:58:32.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Mapiticos.css",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\wwwroot\\css\\Mapiticos.css",
+              "RelativeDocumentMoniker": "Mapiticos\\wwwroot\\css\\Mapiticos.css",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\wwwroot\\css\\Mapiticos.css",
+              "RelativeToolTip": "Mapiticos\\wwwroot\\css\\Mapiticos.css",
+              "ViewState": "AgIAALkHAAAAAAAAAAAYwMYHAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-10-04T18:52:14.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Ver.cshtml",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Lugares\\Ver.cshtml",
+              "RelativeDocumentMoniker": "Mapiticos\\Views\\Lugares\\Ver.cshtml",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Lugares\\Ver.cshtml",
+              "RelativeToolTip": "Mapiticos\\Views\\Lugares\\Ver.cshtml",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAQwJcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-04T18:51:40.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LugaresController.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Controllers\\LugaresController.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Controllers\\LugaresController.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Controllers\\LugaresController.cs",
+              "RelativeToolTip": "Mapiticos\\Controllers\\LugaresController.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAcwMwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T18:48:34.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Lugarrepositorio.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Repositorios\\Lugarrepositorio.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Repositorios\\Lugarrepositorio.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Repositorios\\Lugarrepositorio.cs",
+              "RelativeToolTip": "Mapiticos\\Repositorios\\Lugarrepositorio.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAcwNEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T18:45:06.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LugarViewModel.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Models\\ViewModels\\LugarViewModel.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Models\\ViewModels\\LugarViewModel.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Models\\ViewModels\\LugarViewModel.cs",
+              "RelativeToolTip": "Mapiticos\\Models\\ViewModels\\LugarViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T18:44:18.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ILugarRepositorio.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Repositorios\\ILugarRepositorio.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Repositorios\\ILugarRepositorio.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Repositorios\\ILugarRepositorio.cs",
+              "RelativeToolTip": "Mapiticos\\Repositorios\\ILugarRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T18:44:46.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Agregaraventuraviewmodel.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Models\\ViewModels\\Agregaraventuraviewmodel.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Models\\ViewModels\\Agregaraventuraviewmodel.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Models\\ViewModels\\Agregaraventuraviewmodel.cs",
+              "RelativeToolTip": "Mapiticos\\Models\\ViewModels\\Agregaraventuraviewmodel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-04T19:25:53.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Agregar.cshtml",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Lugares\\Agregar.cshtml",
+              "RelativeDocumentMoniker": "Mapiticos\\Views\\Lugares\\Agregar.cshtml",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Views\\Lugares\\Agregar.cshtml",
+              "RelativeToolTip": "Mapiticos\\Views\\Lugares\\Agregar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-04T19:30:31.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\appsettings.json",
+              "RelativeDocumentMoniker": "Mapiticos\\appsettings.json",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\appsettings.json",
+              "RelativeToolTip": "Mapiticos\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-03T00:28:19.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "00000000000000_CreateIdentitySchema.cs",
+              "DocumentMoniker": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "RelativeDocumentMoniker": "Mapiticos\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "ToolTip": "C:\\Coding_Github\\SC-601-G1\\Mapiticos\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "RelativeToolTip": "Mapiticos\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-03T00:27:05.221Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
